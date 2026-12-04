@@ -35,6 +35,9 @@ module QuepidWarpsearch
     initializer 'quepid_warpsearch.register' do
       Quepid::Plugins.register(
         name:           'warpsearch',
+        types:          [ :search_engine ],
+        vendor:         'WarpSearch',
+        repository:     'https://github.com/frutik/QuepidWarp',
         description:    'WarpSearch search engine preset: its OpenSearch-compatible API, an API-key header and the proxy.',
         engine:         self,
         quepid_api:     1,

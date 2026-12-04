@@ -22,7 +22,7 @@ Add to Quepid's `Gemfile.plugins`, then `bundle install` and restart (see Quepid
 `docs/plugins.md`):
 
 ```ruby
-gem 'quepid-warpsearch', git: 'https://github.com/<you>/quepid-warpsearch'
+gem 'quepid-warpsearch', git: 'https://github.com/frutik/QuepidWarp'
 ```
 
 ## Set up a case

@@ -11,7 +11,7 @@ class WarpsearchPluginTest < ActiveSupport::TestCase
       total: { value: 42, relation: 'eq' },
       hits:  [
         { _id: 'b1', _score: 7.5, _source: { title: 'Dune', id: 'shadow', author: 'Herbert' } },
-        { _id: 'b2', _score: 6.1, _source: { title: 'Emma' } },
+        { _id: 'b2', _score: 6.1, _source: { title: 'Emma' } }
       ],
     },
   }.to_json
